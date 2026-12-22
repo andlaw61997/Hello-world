@@ -1,11 +1,19 @@
 # Hello-world
 
-A small Node.js "Hello world" application.
+A small Node.js project with a "Hello world" app and a number guessing game.
 
 ## Run
 
 ```sh
 npm start
+```
+
+## Play the number guessing game
+
+Run the game and guess the randomly chosen number from 1 to 100:
+
+```sh
+npm run play
 ```
 
 ## Test
@@ -16,4 +24,5 @@ npm test
 
 ## Development
 
-The application entry point is `index.js`. It exports a `hello` function and also prints a greeting when run directly.
+`index.js` exports a `hello` function and prints a greeting when run directly.
+`guessing-game.js` runs the interactive game and exports `getHint` for checking guesses.
