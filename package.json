@@ -1,0 +1,13 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small Node.js Hello world and number guessing programs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "play": "node guessing-game.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
