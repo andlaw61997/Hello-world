@@ -1,6 +1,7 @@
 # Hello-world
 
-A small Node.js project with a "Hello world" app and a number guessing game.
+A world full of beautiful things, with a small Node.js Hello world app,
+a number guessing game, and an animal system.
 
 ## Run
 
@@ -14,6 +15,20 @@ Run the game and guess the randomly chosen number from 1 to 100:
 
 ```sh
 npm run play
+```
+
+## Explore the animal system
+
+Run the built-in animal catalog:
+
+```sh
+npm run animals
+```
+
+The catalog is also available from `animal-system.js`:
+
+```js
+const { getAnimals, findAnimal, describeAnimal } = require("./animal-system");
 ```
 
 ## Test
