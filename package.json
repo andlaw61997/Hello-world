@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node index.js",
     "play": "node guessing-game.js",
+    "animals": "node animal-system.js",
     "test": "node --test"
   },
   "license": "MIT"
